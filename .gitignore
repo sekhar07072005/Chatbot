@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.wav
+*.bak
+*.zip
+.env
+.env.*
+.vscode/
+# Keep local models, the college index and student-facing records out of public repositories.
+models/
+database/
+documents/
